@@ -1,0 +1,12 @@
+h1 {color: red;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 50px;
+}
+body{
+    color :blue;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 2;
+    font-family: 'Georgia', serif
+}
